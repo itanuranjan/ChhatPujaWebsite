@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PrimeStore - Product Details</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-slate-50 text-slate-900">
+    <header class="border-b border-slate-200 bg-white">
+      <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-4">
+        <a href="home.html" class="flex items-center gap-3">
+          <img class="store-logo h-10 w-auto" src="" alt="Store logo" />
+          <span id="store-name" class="text-lg font-bold">PrimeStore</span>
+        </a>
+        <nav class="hidden items-center gap-6 md:flex">
+          <div class="relative">
+            <button id="categories-btn" class="text-sm font-semibold text-slate-700 hover:text-blue-600">Categories</button>
+            <div id="categories-menu" class="absolute left-0 top-8 hidden w-64 rounded-xl border border-slate-200 bg-white p-4 shadow-lg"></div>
+          </div>
+          <div class="relative">
+            <button id="brands-btn" class="text-sm font-semibold text-slate-700 hover:text-blue-600">Brands</button>
+            <div id="brands-menu" class="absolute left-0 top-8 hidden w-48 rounded-xl border border-slate-200 bg-white p-4 shadow-lg"></div>
+          </div>
+          <a href="shop.html" class="text-sm font-semibold text-slate-700 hover:text-blue-600">Shop</a>
+          <a href="support.html" class="text-sm font-semibold text-slate-700 hover:text-blue-600">Support</a>
+        </nav>
+        <div class="flex items-center gap-3">
+          <button id="open-search" class="rounded-full border border-slate-200 px-4 py-2 text-sm">Search</button>
+          <a href="cart.html" class="relative">
+            <span class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-slate-900 text-white">🛒</span>
+            <span id="cart-count" class="absolute -right-2 -top-2 flex h-5 w-5 items-center justify-center rounded-full bg-blue-600 text-xs text-white">0</span>
+          </a>
+          <button id="mobile-menu-toggle" class="md:hidden">☰</button>
+        </div>
+      </div>
+      <div id="mobile-menu" class="hidden border-t border-slate-200 bg-white px-4 py-3 md:hidden">
+        <div class="space-y-2">
+          <a href="shop.html" class="block text-sm font-semibold text-slate-700">Shop</a>
+          <a href="support.html" class="block text-sm font-semibold text-slate-700">Support</a>
+          <a href="login.html" class="block text-sm font-semibold text-slate-700">Login</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="mx-auto max-w-6xl px-4 py-10">
+      <div id="product-detail" class="grid gap-8 lg:grid-cols-2"></div>
+    </main>
+
+    <footer class="mt-12 border-t border-slate-200 bg-white">
+      <div class="mx-auto max-w-6xl px-4 py-10">
+        <div class="grid gap-8 md:grid-cols-3">
+          <div>
+            <div class="flex items-center gap-3">
+              <img class="store-logo h-10 w-auto" src="" alt="Store logo" />
+              <span id="footer-store-name" class="text-lg font-bold">PrimeStore</span>
+            </div>
+            <p id="footer-description" class="mt-3 text-sm text-slate-500"></p>
+          </div>
+          <div>
+            <h3 class="text-sm font-semibold text-slate-700">Quick Links</h3>
+            <ul class="mt-3 space-y-2 text-sm text-slate-500">
+              <li><a href="shop.html" class="hover:text-blue-600">Shop</a></li>
+              <li><a href="support.html" class="hover:text-blue-600">Support</a></li>
+              <li><a href="login.html" class="hover:text-blue-600">Account</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="text-sm font-semibold text-slate-700">Follow</h3>
+            <div id="footer-social" class="mt-3 flex flex-wrap gap-3"></div>
+          </div>
+        </div>
+        <div class="mt-8 flex flex-wrap items-center justify-between gap-3 border-t border-slate-200 pt-4 text-xs text-slate-400">
+          <p>© <span id="footer-year"></span> <span id="footer-store-name">PrimeStore</span>. Powered by VYQDA.</p>
+          <p>Built for PrimeStore Theme.</p>
+        </div>
+      </div>
+    </footer>
+
+    <div id="search-overlay" class="fixed inset-0 z-50 hidden bg-slate-900/70 p-4">
+      <div class="mx-auto max-w-2xl rounded-3xl bg-white p-6">
+        <div class="flex items-center justify-between">
+          <h3 class="text-lg font-semibold">Search Products</h3>
+          <button id="close-search" class="text-slate-400">✕</button>
+        </div>
+        <input id="search-input" type="text" placeholder="Search for products" class="mt-4 w-full rounded-xl border border-slate-200 px-4 py-3" />
+        <div id="search-results" class="mt-4 space-y-3"></div>
+      </div>
+    </div>
+
+    <script src="js/common.js"></script>
+    <script src="js/product-details.js"></script>
+  </body>
+</html>
